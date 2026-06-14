@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: chattermind-backend
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/companions
+    envVars:
+      - key: SPRING_DATASOURCE_URL
+        sync: false
+      - key: DB_USERNAME
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: CORS_ALLOWED_ORIGINS
+        value: https://chattermind-rho.vercel.app,https://chattermind-sertactorozs-projects.vercel.app,https://chattermind-git-main-sertactorozs-projects.vercel.app

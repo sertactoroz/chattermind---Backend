@@ -1,0 +1,3 @@
+ALTER TABLE companions ADD COLUMN IF NOT EXISTS user_id VARCHAR(36);
+ALTER TABLE companions ADD COLUMN IF NOT EXISTS is_public BOOLEAN NOT NULL DEFAULT FALSE;
+CREATE INDEX IF NOT EXISTS idx_companions_user_id ON companions (user_id);

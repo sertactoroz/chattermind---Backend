@@ -1,0 +1,1 @@
+ALTER TABLE messages ALTER COLUMN metadata TYPE TEXT;
